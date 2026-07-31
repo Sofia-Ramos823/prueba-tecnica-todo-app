@@ -1,0 +1,16 @@
+@media (max-width: 600px) {
+
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .form-group {
+    flex-direction: column;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+}

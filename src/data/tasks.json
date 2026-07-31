@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Estudiar React",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Comprar leche",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Preparar prueba técnica",
+    "completed": false
+  }
+]
