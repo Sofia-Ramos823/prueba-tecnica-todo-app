@@ -1,16 +1,63 @@
-# React + Vite
+# Todo App - Prueba Técnica
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación de Lista de Tareas (Todo App) desarrollada con React y Vite.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Visualizar tareas desde un archivo JSON local.
+- Crear nuevas tareas.
+- Marcar tareas como completadas.
+- Eliminar tareas.
+- Filtrar tareas por:
+  - Todas
+  - Pendientes
+  - Completadas
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+## Instalación
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clonar el repositorio:
+
+bash
+git clone https://github.com/Sofia-Ramos823/prueba-tecnica-todo-app.git
+
+
+Entrar al proyecto:
+
+bash
+cd prueba-tecnica-todo-app
+
+
+Instalar dependencias:
+
+bash
+npm install
+
+
+Ejecutar la aplicación:
+
+bash
+npm run dev
+
+
+## Estructura del proyecto
+
+
+src/
+├── components/
+├── data/
+├── App.jsx
+├── main.jsx
+└── index.css
+
+
+## Autor
+
+Sofía Ramos Ampudia
